@@ -1,7 +1,7 @@
-9efb990f9cf1d239ce10af55e5496ac9 *DESCRIPTION
+e42beeb12546232c816c0bd6392ab82b *DESCRIPTION
 fc7ff08485e22d71da71bbd77d04f7d2 *LICENSE
 f7f22ddfe6b4136b0c434c4d18ea9e8b *NAMESPACE
-f55ee48312442fdfe17b1b532ed0f592 *NEWS.md
+766afbb5658cb3827dd241409356d47b *NEWS.md
 3d0252f1526e476ae1689716f9c2b8ee *R/add_input.R
 5b29c5591b3ecaa0f56fc362313c8ddb *R/add_level.R
 408eedc828a53906c14f5f1e7a8cf5f9 *R/add_output.R
@@ -26,7 +26,7 @@ ac0433881ae938fa197224225c8c67d3 *man/class_prediction.Rd
 36c4a8ab0363ffb4fd8fe42393460185 *man/descriptive_statistics.Rd
 9d62394d704b989360db717c3d79e544 *man/factor_analysis.Rd
 a1c0a3c721f43e1d5972b49c0942930d *man/group_comparison.Rd
-40872d898100ccb09ac88bcef94c0e47 *man/mrap-package.Rd
+108b7e561db1185ffc3f5befea0e6bf6 *man/mrap-package.Rd
 4c7bce232e0aa2ae3f9a94df2170cbf2 *man/multilevel_analysis.Rd
 90755127fcd05397dde2ba5cd199cb59 *man/regression_analysis.Rd
 83a147f1d78d9f87544d872c29f53408 *man/stats_aov.Rd
